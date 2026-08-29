@@ -1,4 +1,4 @@
-import { startServer } from "../server.ts";
+import { startServer } from "../server";
 
 let appPromise: ReturnType<typeof startServer> | null = null;
 
