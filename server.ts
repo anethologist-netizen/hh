@@ -2269,9 +2269,17 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, "0.0.0.0", () => {
-    console.log(`Ink & Pages Server running at http://localhost:${PORT}`);
-  });
+    return app;
 }
 
-startServer();
+export { startServer };
+
+if (!process.env.VERCEL) {
+  startServer()
+    .then((app) => {
+      app.listen(PORT, "0.0.0.0", () => {
+        console.log(`Ink & Pages Server running at http://localhost:${PORT}`);
+      });
+    })
+    .catch(console.error);
+}
