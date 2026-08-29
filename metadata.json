@@ -1,0 +1,6 @@
+{
+  "name": "Ink & Pages",
+  "description": "Where words find a page. A complete literary publishing platform for poetry, stories, authors, and books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

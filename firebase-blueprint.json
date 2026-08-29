@@ -1,0 +1,159 @@
+{
+  "entities": {
+    "stories": {
+      "title": "Stories",
+      "description": "Literary stories written by authors",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "authorId": { "type": "string" },
+        "category": { "type": "string" },
+        "excerpt": { "type": "string" },
+        "content": { "type": "string" },
+        "readTime": { "type": "string" },
+        "coverImage": { "type": "string" },
+        "likes": { "type": "number" },
+        "views": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "title", "content"]
+    },
+    "books": {
+      "title": "Books",
+      "description": "Published books and literature",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "authorId": { "type": "string" },
+        "genre": { "type": "string" },
+        "price": { "type": "number" },
+        "pages": { "type": "number" },
+        "rating": { "type": "number" },
+        "coverImage": { "type": "string" },
+        "description": { "type": "string" },
+        "pdfUrl": { "type": "string" },
+        "sampleChapters": { "type": "array" },
+        "isFree": { "type": "boolean" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "title"]
+    },
+    "products": {
+      "title": "Products",
+      "description": "Shop products and merchandise",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "price": { "type": "number" },
+        "originalPrice": { "type": "number" },
+        "category": { "type": "string" },
+        "image": { "type": "string" },
+        "images": { "type": "array" },
+        "description": { "type": "string" },
+        "stock": { "type": "number" },
+        "badge": { "type": "string" },
+        "rating": { "type": "number" },
+        "featured": { "type": "boolean" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "price"]
+    },
+    "authors": {
+      "title": "Authors",
+      "description": "Author profiles and bios",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "bio": { "type": "string" },
+        "avatar": { "type": "string" },
+        "banner": { "type": "string" },
+        "booksCount": { "type": "number" },
+        "followers": { "type": "number" },
+        "social": { "type": "object" },
+        "featured": { "type": "boolean" }
+      },
+      "required": ["id", "name"]
+    },
+    "poems": {
+      "title": "Poems",
+      "description": "Poetry submissions and classics",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "lines": { "type": "array" },
+        "stanzas": { "type": "array" },
+        "tags": { "type": "array" },
+        "likes": { "type": "number" },
+        "views": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "title"]
+    },
+    "orders": {
+      "title": "Orders",
+      "description": "Customer purchase orders",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "items": { "type": "array" },
+        "customerInfo": { "type": "object" },
+        "subtotal": { "type": "number" },
+        "deliveryCharge": { "type": "number" },
+        "discount": { "type": "number" },
+        "totalAmount": { "type": "number" },
+        "paymentMethod": { "type": "string" },
+        "paymentStatus": { "type": "string" },
+        "orderStatus": { "type": "string" },
+        "trackingInfo": { "type": "object" },
+        "statusHistory": { "type": "array" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "items", "totalAmount"]
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Global website settings and configuration",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "siteName": { "type": "string" },
+        "siteTagline": { "type": "string" },
+        "siteLogo": { "type": "string" },
+        "announcement": { "type": "string" },
+        "supportEmail": { "type": "string" },
+        "supportPhone": { "type": "string" },
+        "upiId": { "type": "string" },
+        "upiName": { "type": "string" },
+        "upiQrCode": { "type": "string" },
+        "shippingCost": { "type": "number" },
+        "freeShippingThreshold": { "type": "number" }
+      },
+      "required": ["id"]
+    },
+    "users": {
+      "title": "Users",
+      "description": "Registered app users and admin accounts",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "passwordHash": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "email"]
+    }
+  }
+}
