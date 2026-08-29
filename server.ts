@@ -10,8 +10,7 @@ import {
   deleteDocument,
   fetchCollection,
   fetchDocument,
-} from "./src/lib/firestoreServer";
-
+} from "../src/lib/firestoreServer";
 declare global {
   namespace Express {
     interface Request {
