@@ -27,7 +27,9 @@ declare global {
 
 const PORT = 3000;
 const JWT_SECRET = process.env.JWT_SECRET || "ink-and-pages-secret-key-2026";
-const DATA_DIR = path.join(process.cwd(), "data");
+const DATA_DIR = process.env.VERCEL
+  ? path.join("/tmp", "ink-pages-data")
+  : path.join(process.cwd(), "data");
 const DB_FILE = path.join(DATA_DIR, "db.json");
 const UPLOADS_DIR = path.join(DATA_DIR, "uploads");
 
