@@ -1,4 +1,15 @@
 {
+  "functions": {
+    "api/index.ts": {
+      "includeFiles": [
+        "server.ts",
+        "src/**",
+        "firebase-applet-config.json",
+        "firebase-blueprint.json",
+        "firestore.rules"
+      ]
+    }
+  },
   "rewrites": [
     {
       "source": "/api/:path*",
